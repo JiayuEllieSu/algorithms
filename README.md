@@ -1,3 +1,2 @@
 # algorithms
-Algorithms in Java
-Processing 
+Algorithms in Java. We use Processing.
